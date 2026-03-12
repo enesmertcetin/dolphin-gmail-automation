@@ -1,0 +1,47 @@
+{
+  "adb": {
+    "device_id": "RF8NA22DVJP"
+  },
+  "dolphin": {
+    "api_token": "YOUR_DOLPHIN_API_TOKEN"
+  },
+  "paths": {
+    "browser_profiles": "C:\\Users\\enesm\\AppData\\Roaming\\dolphin_anty\\browser_profiles",
+    "dolphin_logs": "C:\\Users\\enesm\\AppData\\Roaming\\dolphin_anty\\logs"
+  },
+  "database": {
+    "basla": {
+      "host": "localhost",
+      "user": "root",
+      "password": "YOUR_DB_PASSWORD",
+      "database": "basla"
+    },
+    "s20": {
+      "host": "localhost",
+      "user": "root",
+      "password": "YOUR_DB_PASSWORD",
+      "database": "s20"
+    }
+  },
+  "arduino": {
+    "baud_rate": 9600,
+    "timeout": 1,
+    "vendor_ids": ["2341:8036", "2341:0036"],
+    "descriptions": ["Arduino Leonardo", "Leonardo"],
+    "manual_port": "COM13",
+    "auto_detect": true
+  },
+  "timeouts": {
+    "profile_start": 5,
+    "page_load": 30,
+    "network_idle": 15,
+    "adb_command": 10
+  },
+  "delays": {
+    "arduino_char": [0.015, 0.15],
+    "arduino_key": [0.1, 0.3],
+    "page_wait": [200, 400],
+    "ip_change_wait": 2,
+    "cycle_wait": 3
+  }
+}
