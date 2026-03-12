@@ -2,12 +2,25 @@
 
 This folder contains a Dolphin Anty based browser automation suite centered around Gmail account creation, browser profile management, cookie import, and multiple execution variants for different environments.
 
+## Stack
+
+- Python
+- Dolphin Anty automation
+- Playwright and requests-based helpers
+- Proxy rotation and profile management
+
 ## What This Project Does
 
 - Creates and manages anti-detect browser profiles through Dolphin Anty.
 - Automates Gmail-related signup or session workflows with proxy rotation and browser fingerprint changes.
 - Supports several execution styles: full automation, no-Arduino variants, test variants, cookie import helpers, and semi-manual flows.
 - Stores runtime state in MySQL-backed or local workflow files and uses JSON config files for environment settings.
+
+## Highlights
+
+- Supports multiple workflow variants for the same account-creation pipeline.
+- Combines profile lifecycle control, proxy handling, and cookie import.
+- Includes per-file documentation for the main automation branches.
 
 ## Inferred Dependencies
 
